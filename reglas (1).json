@@ -1,0 +1,833 @@
+{
+    "rango_edad": [
+        {
+            "edad_minima": 18,
+            "grupo": "adulto"
+        },
+        {
+            "edad_minima": 14,
+            "grupo": "adolescente"
+        },
+        {
+            "edad_minima": 0,
+            "grupo": "infantil"
+        }
+    ],
+    "rango_calificacion": [
+        {
+            "calificacion_minima": 8,
+            "tipo_calificacion": "alto"
+        },
+        {
+            "calificacion_minima": 5,
+            "tipo_calificacion": "medio"
+        },
+        {
+            "calificacion_minima": 1,
+            "tipo_calificacion": "bajo"
+        }
+    ],
+    "rango_duracion": [
+        {
+            "duracion_maxima": 90,
+            "tipo_duracion": "corta"
+        },
+        {
+            "duracion_maxima": 120,
+            "tipo_duracion": "media"
+        },
+        {
+            "duracion_maxima": "infinito",
+            "tipo_duracion": "alta"
+        }
+    ],
+    "regla_recomendacion_1": [
+        {
+            "genero": "terror",
+            "recomendaciones": [
+                [
+                    "popular",
+                    "El Conjuro"
+                ],
+                [
+                    "poco conocida",
+                    "Aterrados"
+                ]
+            ]
+        },
+        {
+            "genero": "drama",
+            "recomendaciones": [
+                [
+                    "popular",
+                    "En busca de la felicidad"
+                ],
+                [
+                    "poco conocida",
+                    "Manchester junto al mar"
+                ]
+            ]
+        },
+        {
+            "genero": "comedia",
+            "recomendaciones": [
+                [
+                    "popular",
+                    "Son como niños"
+                ],
+                [
+                    "poco conocida",
+                    "Quemar despues de leer"
+                ]
+            ]
+        }
+    ],
+    "regla_recomendacion_2": [
+        {
+            "genero": "terror",
+            "recomendaciones": [
+                [
+                    "animada",
+                    "ParaNorman"
+                ],
+                [
+                    "live-action",
+                    "It"
+                ]
+            ]
+        },
+        {
+            "genero": "drama",
+            "recomendaciones": [
+                [
+                    "animada",
+                    "Coco"
+                ],
+                [
+                    "live-action",
+                    "Forrest Gump"
+                ]
+            ]
+        },
+        {
+            "genero": "comedia",
+            "recomendaciones": [
+                [
+                    "animada",
+                    "Shrek"
+                ],
+                [
+                    "live-action",
+                    "¿Que paso ayer?"
+                ]
+            ]
+        }
+    ],
+    "regla_recomendacion_3": [
+        {
+            "genero": "terror",
+            "recomendaciones": [
+                [
+                    "moderno",
+                    "Hereditary (El legado del diablo)"
+                ],
+                [
+                    "clasico",
+                    "El exorcista"
+                ]
+            ]
+        },
+        {
+            "genero": "drama",
+            "recomendaciones": [
+                [
+                    "moderno",
+                    "Oppenheimer"
+                ],
+                [
+                    "clasico",
+                    "El padrino"
+                ]
+            ]
+        },
+        {
+            "genero": "comedia",
+            "recomendaciones": [
+                [
+                    "moderno",
+                    "Bad Boys: Ride or Die"
+                ],
+                [
+                    "clasico",
+                    "La mascara"
+                ]
+            ]
+        }
+    ],
+    "regla_recomendacion_4": [
+        {
+            "calificacion_minima": 8,
+            "recomendaciones": [
+                [
+                    "terror",
+                    "El resplandor"
+                ],
+                [
+                    "drama",
+                    "Sueño de fuga"
+                ],
+                [
+                    "comedia",
+                    "Amigos intocables"
+                ]
+            ]
+        },
+        {
+            "calificacion_minima": 5,
+            "recomendaciones": [
+                [
+                    "terror",
+                    "Scream"
+                ],
+                [
+                    "drama",
+                    "Spencer"
+                ],
+                [
+                    "comedia",
+                    "El dia de la marmota (Groundhog Day)"
+                ]
+            ]
+        },
+        {
+            "calificacion_minima": 1,
+            "recomendaciones": [
+                [
+                    "terror",
+                    "Nunca digas su nombre"
+                ],
+                [
+                    "drama",
+                    "No mires arriba (Don't Look Up)"
+                ],
+                [
+                    "comedia",
+                    "Jack y Jill"
+                ]
+            ]
+        }
+    ],
+    "regla_recomendacion_5": [
+        {
+            "calificacion_minima": 8,
+            "recomendaciones": [
+                [
+                    0,
+                    90,
+                    "El gigante de hierro"
+                ],
+                [
+                    90,
+                    120,
+                    "Volver al futuro"
+                ],
+                [
+                    120,
+                    "infinito",
+                    "La princesa Mononoke"
+                ]
+            ]
+        },
+        {
+            "calificacion_minima": 5,
+            "recomendaciones": [
+                [
+                    0,
+                    90,
+                    "El niño y la bestia"
+                ],
+                [
+                    90,
+                    120,
+                    "Amigos salvajes 3"
+                ],
+                [
+                    120,
+                    "infinito",
+                    "John Wick"
+                ]
+            ]
+        },
+        {
+            "calificacion_minima": 1,
+            "recomendaciones": [
+                [
+                    0,
+                    90,
+                    "Legalmente rubia"
+                ],
+                [
+                    90,
+                    120,
+                    "Cats"
+                ],
+                [
+                    120,
+                    "infinito",
+                    "Dragon Ball Evolucion"
+                ]
+            ]
+        }
+    ],
+    "regla_recomendacion_6": [
+        {
+            "genero": "terror",
+            "recomendaciones": [
+                [
+                    "ingles",
+                    "intenso",
+                    "A Quiet Place"
+                ],
+                [
+                    "ingles",
+                    "tranquilo",
+                    "The Witch"
+                ],
+                [
+                    "español",
+                    "intenso",
+                    "REC"
+                ],
+                [
+                    "español",
+                    "tranquilo",
+                    "El Orfanato"
+                ]
+            ]
+        },
+        {
+            "genero": "drama",
+            "recomendaciones": [
+                [
+                    "ingles",
+                    "intenso",
+                    "21 Jump Street"
+                ],
+                [
+                    "ingles",
+                    "tranquilo",
+                    "Legally Blonde"
+                ],
+                [
+                    "español",
+                    "intenso",
+                    "Papá por un dia"
+                ],
+                [
+                    "español",
+                    "tranquilo",
+                    "¿Y donde estan las rubias?"
+                ]
+            ]
+        },
+        {
+            "genero": "comedia",
+            "recomendaciones": [
+                [
+                    "ingles",
+                    "intenso",
+                    "Whiplash"
+                ],
+                [
+                    "ingles",
+                    "tranquilo",
+                    "The Notebook"
+                ],
+                [
+                    "español",
+                    "intenso",
+                    "Tres metros sobre el cielo"
+                ],
+                [
+                    "español",
+                    "tranquilo",
+                    "La sociedad de las nieves"
+                ]
+            ]
+        }
+    ],
+    "regla_recomendacion_7": [
+        {
+            "edad_minima": 18,
+            "recomendaciones": [
+                [
+                    "terror",
+                    "animada",
+                    "Perfect Blue"
+                ],
+                [
+                    "terror",
+                    "live-action",
+                    "Midsommar"
+                ],
+                [
+                    "comedia",
+                    "animada",
+                    "South Park: Mayor, más largo y sin cortes"
+                ],
+                [
+                    "comedia",
+                    "live-action",
+                    "El lobo de Wall Street"
+                ],
+                [
+                    "drama",
+                    "animada",
+                    "El mundo de Holli"
+                ],
+                [
+                    "drama",
+                    "live-action",
+                    "El club de la pelea"
+                ]
+            ]
+        },
+        {
+            "edad_minima": 14,
+            "recomendaciones": [
+                [
+                    "terror",
+                    "animada",
+                    "Coraline y la puerta secreta"
+                ],
+                [
+                    "terror",
+                    "live-action",
+                    "M3GAN"
+                ],
+                [
+                    "comedia",
+                    "animada",
+                    "Space Jam: una nueva era"
+                ],
+                [
+                    "comedia",
+                    "live-action",
+                    "Chicas pesadas (Mean Girls)"
+                ],
+                [
+                    "drama",
+                    "animada",
+                    "La tumba de las luciérnagas"
+                ],
+                [
+                    "drama",
+                    "live-action",
+                    "Las ventajas de ser invisible"
+                ]
+            ]
+        },
+        {
+            "edad_minima": 7,
+            "recomendaciones": [
+                [
+                    "terror",
+                    "animada",
+                    "Monster House"
+                ],
+                [
+                    "terror",
+                    "live-action",
+                    "Casper"
+                ],
+                [
+                    "comedia",
+                    "animada",
+                    "Minions"
+                ],
+                [
+                    "comedia",
+                    "live-action",
+                    "Angry Birds 3"
+                ],
+                [
+                    "drama",
+                    "animada",
+                    "UP: Una aventura de altura"
+                ],
+                [
+                    "drama",
+                    "live-action",
+                    "Tinkerbell y la bestia de nunca jamas"
+                ]
+            ]
+        }
+    ],
+    "regla_recomendacion_8": [
+        {
+            "genero": "terror",
+            "epocas": {
+                "moderno": [
+                    [
+                        "animada",
+                        "popular",
+                        "Hotel Transylvania"
+                    ],
+                    [
+                        "animada",
+                        "poco conocida",
+                        "Frankenweenie"
+                    ],
+                    [
+                        "live-action",
+                        "popular",
+                        "Escalofríos"
+                    ],
+                    [
+                        "live-action",
+                        "poco conocida",
+                        "El cadaver de la novia"
+                    ]
+                ],
+                "clasico": [
+                    [
+                        "animada",
+                        "popular",
+                        "El extraño mundo de Jack"
+                    ],
+                    [
+                        "animada",
+                        "poco conocida",
+                        "Las aventuras de Ichabod y el Sr. Sapo"
+                    ],
+                    [
+                        "live-action",
+                        "popular",
+                        "Beetlejuice"
+                    ],
+                    [
+                        "live-action",
+                        "poco conocida",
+                        "Abracadabra (Hocus Pocus)"
+                    ]
+                ]
+            }
+        },
+        {
+            "genero": "comedia",
+            "epocas": {
+                "moderno": [
+                    [
+                        "animada",
+                        "popular",
+                        "Intensamente"
+                    ],
+                    [
+                        "animada",
+                        "poco conocida",
+                        "Los Mitchell vs. las Máquinas"
+                    ],
+                    [
+                        "live-action",
+                        "popular",
+                        "Barbie"
+                    ],
+                    [
+                        "live-action",
+                        "poco conocida",
+                        "Alexander y un día terrible, horrible, malo... ¡muy malo!"
+                    ]
+                ],
+                "clasico": [
+                    [
+                        "animada",
+                        "popular",
+                        "El Libro de la Selva"
+                    ],
+                    [
+                        "animada",
+                        "poco conocida",
+                        "Las locuras del emperador"
+                    ],
+                    [
+                        "live-action",
+                        "popular",
+                        "Mi pobre angelito"
+                    ],
+                    [
+                        "live-action",
+                        "poco conocida",
+                        "Matilda"
+                    ]
+                ]
+            }
+        },
+        {
+            "genero": "otro",
+            "epocas": {
+                "moderno": [
+                    [
+                        "animada",
+                        "popular",
+                        "Soul"
+                    ],
+                    [
+                        "animada",
+                        "poco conocida",
+                        "El Principito"
+                    ],
+                    [
+                        "live-action",
+                        "popular",
+                        "Wonder"
+                    ],
+                    [
+                        "live-action",
+                        "poco conocida",
+                        "La razón de estar contigo"
+                    ]
+                ],
+                "clasico": [
+                    [
+                        "animada",
+                        "popular",
+                        "El Rey León"
+                    ],
+                    [
+                        "animada",
+                        "poco conocida",
+                        "El gigante de hierro"
+                    ],
+                    [
+                        "live-action",
+                        "popular",
+                        "E.T. El Extraterrestre"
+                    ],
+                    [
+                        "live-action",
+                        "poco conocida",
+                        "Karate Kid"
+                    ]
+                ]
+            }
+        }
+    ],
+    "tabla_reglas_score_idioma_tono": [
+        {
+            "edad_minima": 18,
+            "reglas": [
+                [
+                    "ingles",
+                    null,
+                    -2
+                ],
+                [
+                    null,
+                    "intenso",
+                    -2
+                ],
+                [
+                    "español",
+                    null,
+                    1
+                ],
+                [
+                    null,
+                    "tranquilo",
+                    1
+                ]
+            ]
+        },
+        {
+            "edad_minima": 14,
+            "reglas": [
+                [
+                    "ingles",
+                    null,
+                    -1
+                ],
+                [
+                    null,
+                    "intenso",
+                    -1
+                ],
+                [
+                    "español",
+                    null,
+                    2
+                ],
+                [
+                    null,
+                    "tranquilo",
+                    2
+                ]
+            ]
+        },
+        {
+            "edad_minima": 7,
+            "reglas": [
+                [
+                    null,
+                    null,
+                    3
+                ]
+            ]
+        }
+    ],
+    "tabla_reglas_score_epoca_tipo": [
+        {
+            "edad_minima": 18,
+            "reglas": [
+                [
+                    "moderno",
+                    null,
+                    1
+                ],
+                [
+                    null,
+                    "animada",
+                    1
+                ],
+                [
+                    "clasico",
+                    null,
+                    -2
+                ],
+                [
+                    null,
+                    "live-action",
+                    -2
+                ]
+            ]
+        },
+        {
+            "edad_minima": 14,
+            "reglas": [
+                [
+                    "moderno",
+                    null,
+                    2
+                ],
+                [
+                    null,
+                    "animada",
+                    2
+                ],
+                [
+                    "clasico",
+                    null,
+                    -1
+                ],
+                [
+                    null,
+                    "live-action",
+                    -1
+                ]
+            ]
+        },
+        {
+            "edad_minima": 7,
+            "reglas": [
+                [
+                    null,
+                    null,
+                    3
+                ]
+            ]
+        }
+    ],
+    "tabla_reglas_score_duracion_edad": [
+        {
+            "edad_minima": 18,
+            "reglas": [
+                [
+                    "corta",
+                    1
+                ],
+                [
+                    "media",
+                    0
+                ],
+                [
+                    "alta",
+                    -2
+                ]
+            ]
+        },
+        {
+            "edad_minima": 14,
+            "reglas": [
+                [
+                    "corta",
+                    2
+                ],
+                [
+                    "media",
+                    0
+                ],
+                [
+                    "alta",
+                    -1
+                ]
+            ]
+        },
+        {
+            "edad_minima": 7,
+            "reglas": [
+                [
+                    null,
+                    3
+                ]
+            ]
+        }
+    ],
+    "categorias_graficos": [
+        {
+            "titulo": "Preferencias por género",
+            "ruta": [
+                "genero"
+            ],
+            "categorias": [
+                {
+                    "valor": "terror",
+                    "nombre": "Terror",
+                    "simbolo": "🟥"
+                },
+                {
+                    "valor": "comedia",
+                    "nombre": "Comedia",
+                    "simbolo": "🟨"
+                },
+                {
+                    "valor": "drama",
+                    "nombre": "Drama",
+                    "simbolo": "🟪"
+                }
+            ]
+        },
+        {
+            "titulo": "Perfiles de usuarios",
+            "ruta": [
+                "resultados",
+                "perfil"
+            ],
+            "categorias": [
+                {
+                    "valor": "adulto",
+                    "nombre": "Adulto",
+                    "simbolo": "🟦"
+                },
+                {
+                    "valor": "adolescente",
+                    "nombre": "Adolescente",
+                    "simbolo": "🟩"
+                },
+                {
+                    "valor": "infantil",
+                    "nombre": "Infantil",
+                    "simbolo": "🟧"
+                }
+            ]
+        }
+    ]
+}

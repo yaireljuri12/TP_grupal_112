@@ -1,0 +1,126 @@
+[
+    {
+        "nombre": "Pepe",
+        "edad": 15,
+        "genero": "terror",
+        "epoca": "clasico",
+        "idioma": "ingles",
+        "duracion": 120,
+        "tipo": "live-action",
+        "popularidad": "poco conocida",
+        "tono": "intenso",
+        "calificacion": 10,
+        "resultados": {
+            "recomendaciones": [
+                "Aterrados",
+                "It",
+                "El exorcista",
+                "El resplandor",
+                "Scream",
+                "Nunca digas su nombre",
+                "Volver al futuro",
+                "Amigos salvajes 3",
+                "Cats",
+                "A Quiet Place",
+                "M3GAN",
+                "Casper",
+                "Abracadabra (Hocus Pocus)"
+            ],
+            "score": 1,
+            "perfil": "adulto"
+        }
+    },
+    {
+        "nombre": "Juan",
+        "edad": 18,
+        "genero": "drama",
+        "epoca": "moderno",
+        "idioma": "espa\u00f1ol",
+        "duracion": 80,
+        "tipo": "animada",
+        "popularidad": "popular",
+        "tono": "intenso",
+        "calificacion": 10,
+        "resultados": {
+            "recomendaciones": [
+                "En busca de la felicidad",
+                "Coco",
+                "Oppenheimer",
+                "Sue\u00f1o de fuga",
+                "Spencer",
+                "No mires arriba (Don't Look Up)",
+                "El gigante de hierro",
+                "El ni\u00f1o y la bestia",
+                "Legalmente rubia",
+                "Pap\u00e1 por un dia",
+                "El mundo de Holli",
+                "La tumba de las luci\u00e9rnagas",
+                "UP: Una aventura de altura"
+            ],
+            "score": 7,
+            "perfil": "adolescente"
+        }
+    },
+    {
+        "nombre": "Federico",
+        "edad": 18,
+        "genero": "terror",
+        "epoca": "clasico",
+        "idioma": "ingles",
+        "duracion": 120,
+        "tipo": "live-action",
+        "popularidad": "popular",
+        "tono": "intenso",
+        "calificacion": 10,
+        "resultados": {
+            "recomendaciones": [
+                "El Conjuro",
+                "It",
+                "El exorcista",
+                "El resplandor",
+                "Scream",
+                "Nunca digas su nombre",
+                "Volver al futuro",
+                "Amigos salvajes 3",
+                "Cats",
+                "A Quiet Place",
+                "Midsommar",
+                "M3GAN",
+                "Casper",
+                "Beetlejuice"
+            ],
+            "score": 0,
+            "perfil": "adulto"
+        }
+    },
+    {
+        "nombre": "Pablo",
+        "edad": 10,
+        "genero": "comedia",
+        "epoca": "moderno",
+        "idioma": "espa\u00f1ol",
+        "duracion": 90,
+        "tipo": "animada",
+        "popularidad": "popular",
+        "tono": "intenso",
+        "calificacion": 10,
+        "resultados": {
+            "recomendaciones": [
+                "Son como ni\u00f1os",
+                "Shrek",
+                "Bad Boys: Ride or Die",
+                "Amigos intocables",
+                "El dia de la marmota (Groundhog Day)",
+                "Jack y Jill",
+                "El gigante de hierro",
+                "El ni\u00f1o y la bestia",
+                "Legalmente rubia",
+                "Tres metros sobre el cielo",
+                "Minions",
+                "Intensamente"
+            ],
+            "score": 10,
+            "perfil": "infantil"
+        }
+    }
+]
